@@ -1,0 +1,815 @@
+{
+  "metadata": {
+    "model": "meditron",
+    "prompt_version": "v3_neutro",
+    "metadata_path": "salida/dataset_metadatos_final.json",
+    "total_available": 1000,
+    "evaluation_started": "2026-05-19T01:37:22.824530",
+    "task": "PLAUSIBILITY_TEST_HUMAN_VS_IA",
+    "samples_evaluated": 200,
+    "random_seed": 42,
+    "evaluation_completed": "2026-05-19T01:37:22.837333"
+  },
+  "results": [
+    {
+      "id": "SYN_0655",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0115",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0026",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0760",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0282",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0251",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0229",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0143",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0755",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0105",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0693",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0759",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0914",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0559",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0090",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0605",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0433",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0033",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0031",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0096",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0224",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0239",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0518",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0617",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0028",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0575",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0204",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0734",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0666",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0719",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0987",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0430",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0226",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0460",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0604",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0285",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0829",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0891",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0007",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0778",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0826",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0164",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0715",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0984",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0349",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0965",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0160",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0221",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0782",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0345",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0991",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0095",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0390",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0100",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0368",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0868",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0353",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0619",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0271",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0827",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0045",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0748",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0471",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0550",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0128",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0388",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0081",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0566",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0301",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0850",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0644",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0634",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0907",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0883",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0371",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0592",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0197",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0722",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0072",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0047",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0678",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0234",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0792",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0297",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0082",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0876",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0979",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0888",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0104",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0948",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0955",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0465",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0651",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0855",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0374",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0167",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0380",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0364",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0215",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0687",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0274",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0971",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0700",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0664",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0074",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0624",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0908",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0176",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0547",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0747",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0995",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0168",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0474",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0389",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0277",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0656",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0705",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0571",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0225",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0702",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0333",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0864",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0787",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0795",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0058",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0235",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0842",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0983",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0825",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0324",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0411",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0275",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0068",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0217",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0581",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0736",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0323",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0218",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0672",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0512",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0406",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0659",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0470",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0147",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0272",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0993",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0253",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0763",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0975",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0552",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0270",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0765",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0599",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0439",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0598",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0409",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0926",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0882",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0142",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0522",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0506",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0094",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0774",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0049",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0113",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0157",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0643",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0959",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0812",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0697",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0957",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0611",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0066",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0395",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0391",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0964",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0480",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0542",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0258",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0567",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0012",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0831",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0739",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0118",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0699",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0937",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0769",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0900",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0788",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0657",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0956",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0999",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0932",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0446",
+      "clasificacion": "HUMANO"
+    },
+    {
+      "id": "SYN_0162",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0909",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0004",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0740",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0737",
+      "clasificacion": "NO_CLASIFICADO"
+    },
+    {
+      "id": "SYN_0931",
+      "clasificacion": "NO_CLASIFICADO"
+    }
+  ]
+}

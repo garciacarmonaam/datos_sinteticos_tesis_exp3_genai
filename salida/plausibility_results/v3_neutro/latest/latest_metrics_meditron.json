@@ -1,0 +1,23 @@
+{
+  "metadata": {
+    "model": "meditron",
+    "prompt_version": "v3_neutro",
+    "metadata_path": "salida/dataset_metadatos_final.json",
+    "total_available": 1000,
+    "evaluation_started": "2026-05-19T01:37:22.824530",
+    "task": "PLAUSIBILITY_TEST_HUMAN_VS_IA",
+    "samples_evaluated": 200,
+    "random_seed": 42,
+    "evaluation_completed": "2026-05-19T01:37:22.837333"
+  },
+  "aggregated_at": "2026-05-19T04:56:43.344842",
+  "total_samples": 200,
+  "clasificaciones": {
+    "NO_CLASIFICADO": 144,
+    "HUMANO": 56
+  },
+  "proporcion_humano": 1.0,
+  "proporcion_ia": 0.0,
+  "tasa_exito_clasificacion": 0.28,
+  "interpretacion": "EXCELENTE - Los sintéticos son indistinguibles de textos humanos"
+}

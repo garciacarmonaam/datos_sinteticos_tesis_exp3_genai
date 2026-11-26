@@ -1,0 +1,178 @@
+[
+  {
+    "indice": 1,
+    "semilla": "Hist6",
+    "variante": {
+      "edad": 33,
+      "sexo": "varón",
+      "procedencia": "UCI de otro centro",
+      "motivo_ingreso": "pérdida súbita de conciencia",
+      "diagnostico": "disección aórtica tipo B",
+      "fecha_ingreso_uci": "31/05/2024",
+      "fecha_alta_uci": "14/07/2024",
+      "_es_exitus": false,
+      "_estancia_dias": 44
+    },
+    "error": "Texto vacío o demasiado corto"
+  },
+  {
+    "indice": 2,
+    "semilla": "Hist2",
+    "variante": {
+      "edad": 63,
+      "sexo": "mujer",
+      "procedencia": "Planta de Neurología",
+      "motivo_ingreso": "aplastamiento por atropello",
+      "diagnostico": "hemorragia alveolar difusa",
+      "fecha_ingreso_uci": "28/08/2025",
+      "fecha_alta_uci": "27/09/2025",
+      "_es_exitus": false,
+      "_estancia_dias": 30
+    },
+    "error": "Texto vacío o demasiado corto"
+  },
+  {
+    "indice": 3,
+    "semilla": "Hist5",
+    "variante": {
+      "edad": 86,
+      "sexo": "mujer",
+      "procedencia": "Planta de Medicina Interna",
+      "motivo_ingreso": "traumatismo craneoencefálico severo",
+      "diagnostico": "pancreatitis necrohemorrágica",
+      "fecha_ingreso_uci": "01/02/2025",
+      "fecha_alta_uci": "05/03/2025",
+      "_es_exitus": false,
+      "_estancia_dias": 32
+    },
+    "error": "Texto vacío o demasiado corto"
+  },
+  {
+    "indice": 4,
+    "semilla": "Hist4",
+    "variante": {
+      "edad": 96,
+      "sexo": "varón",
+      "procedencia": "Quirófano",
+      "motivo_ingreso": "dolor torácico agudo",
+      "diagnostico": "carcinoma de pulmón no microcítico (CPNM) estadio IV",
+      "fecha_ingreso_uci": "02/11/2025",
+      "fecha_alta_uci": "17/12/2025",
+      "_es_exitus": false,
+      "_estancia_dias": 45
+    },
+    "error": "Texto vacío o demasiado corto"
+  },
+  {
+    "indice": 5,
+    "semilla": "Hist4",
+    "variante": {
+      "edad": 60,
+      "sexo": "mujer",
+      "procedencia": "Quirófano",
+      "motivo_ingreso": "accidente de tráfico con politraumatismo",
+      "diagnostico": "neumonía adquirida en la comunidad grave",
+      "fecha_ingreso_uci": "23/05/2025",
+      "fecha_alta_uci": "05/07/2025",
+      "_es_exitus": false,
+      "_estancia_dias": 43
+    },
+    "error": "Texto vacío o demasiado corto"
+  },
+  {
+    "indice": 6,
+    "semilla": "Hist4",
+    "variante": {
+      "edad": 87,
+      "sexo": "mujer",
+      "procedencia": "UCI de otro centro",
+      "motivo_ingreso": "quemadura grave (>20% SCQ)",
+      "diagnostico": "mieloma múltiple en recaída",
+      "fecha_ingreso_uci": "10/12/2024",
+      "fecha_alta_uci": "22/12/2024",
+      "_es_exitus": false,
+      "_estancia_dias": 12
+    },
+    "error": "Texto vacío o demasiado corto"
+  },
+  {
+    "indice": 7,
+    "semilla": "Hist4",
+    "variante": {
+      "edad": 64,
+      "sexo": "mujer",
+      "procedencia": "Planta de Cardiología",
+      "motivo_ingreso": "disección aórtica aguda",
+      "diagnostico": "endocarditis infecciosa con sepsis",
+      "fecha_ingreso_uci": "29/06/2024",
+      "fecha_alta_uci": "05/07/2024",
+      "_es_exitus": false,
+      "_estancia_dias": 6
+    },
+    "error": "Texto vacío o demasiado corto"
+  },
+  {
+    "indice": 8,
+    "semilla": "Hist6",
+    "variante": {
+      "edad": 80,
+      "sexo": "mujer",
+      "procedencia": "Urgencias",
+      "motivo_ingreso": "déficit motor agudo (hemiplejía)",
+      "diagnostico": "miocardiopatía dilatada",
+      "fecha_ingreso_uci": "24/07/2025",
+      "fecha_alta_uci": "28/07/2025",
+      "_es_exitus": false,
+      "_estancia_dias": 4
+    },
+    "error": "Texto vacío o demasiado corto"
+  },
+  {
+    "indice": 9,
+    "semilla": "Hist5",
+    "variante": {
+      "edad": 40,
+      "sexo": "varón",
+      "procedencia": "Planta de Cardiología",
+      "motivo_ingreso": "insuficiencia respiratoria aguda",
+      "diagnostico": "trombosis venosa cerebral profunda",
+      "fecha_ingreso_uci": "22/10/2025",
+      "fecha_alta_uci": "15/11/2025",
+      "_es_exitus": false,
+      "_estancia_dias": 24
+    },
+    "error": "Texto vacío o demasiado corto"
+  },
+  {
+    "indice": 10,
+    "semilla": "Hist3",
+    "variante": {
+      "edad": 55,
+      "sexo": "mujer",
+      "procedencia": "Urgencias",
+      "motivo_ingreso": "parada cardiorrespiratoria extrahospitalaria",
+      "diagnostico": "SDRA moderado",
+      "fecha_ingreso_uci": "14/12/2025",
+      "fecha_alta_uci": "19/01/2026",
+      "_es_exitus": false,
+      "_estancia_dias": 36
+    },
+    "error": "Texto vacío o demasiado corto"
+  },
+  {
+    "indice": 11,
+    "semilla": "Hist3",
+    "variante": {
+      "edad": 55,
+      "sexo": "varón",
+      "procedencia": "Planta de Neurología",
+      "motivo_ingreso": "taponamiento cardíaco",
+      "diagnostico": "mesotelioma pleural",
+      "fecha_ingreso_uci": "22/08/2025",
+      "fecha_alta_uci": "09/09/2025",
+      "_es_exitus": false,
+      "_estancia_dias": 18
+    },
+    "error": "Texto vacío o demasiado corto"
+  }
+]
